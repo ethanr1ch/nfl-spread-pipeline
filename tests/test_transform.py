@@ -71,4 +71,4 @@ def test_team_summary_breaks_ties_by_average_cover_margin():
         "team_margin": [1.0, -1.0, 10.0, -1.0],
     })
     summary = team_summary(long)
-    assert list(summary["team"]) == ["BBB", "AAA"]  # same cover %, BBB covers by more
+    assert list(summary["team"]) == ["BBB", "AAA"]
