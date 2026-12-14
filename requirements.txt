@@ -4,3 +4,4 @@ streamlit>=1.30
 seaborn>=0.13
 matplotlib>=3.8
 pytest>=7.4
+pyarrow>=14
