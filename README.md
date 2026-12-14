@@ -67,4 +67,4 @@ The pipeline saves three files in the data folder. team_games.parquet and team_g
 
 ## AI use statement
 
-I used Claude for more efficient ways to write my code. I also checked my code often with Claude but still wrote the code in by hand and made changes where I saw fit.
+I used Claude for more efficient ways to write my code. I also checked my code often with Claude but still wrote the code in by hand and made changes where I saw fit. I also had Claude help me make this README.md to make it as clean and understandable as possible.
