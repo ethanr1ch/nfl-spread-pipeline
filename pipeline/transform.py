@@ -87,7 +87,9 @@ def team_summary(team_games):
     ).reset_index()
     summary["no_covers"] = summary["games"] - summary["covers"] - summary["pushes"]
     summary["cover_pct"] = summary["covers"] / (summary["games"] - summary["pushes"])
-    return summary.sort_values("cover_pct", ascending=False).reset_index(drop=True)
+    return summary.sort_values(
+        ["cover_pct", "avg_cover_margin"], ascending=False
+    ).reset_index(drop=True)
 
 
 if __name__ == "__main__":

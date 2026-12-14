@@ -61,3 +61,14 @@ def test_merge_games_drops_unmatched_games():
     lines = sample_games()[["season", "week", "home_team", "away_team", "home_score",
                             "away_score", "spread_line", "total_line"]].iloc[:1]
     assert len(merge_games(espn, lines)) == 1
+
+def test_team_summary_breaks_ties_by_average_cover_margin():
+    long = pd.DataFrame({
+        "team": ["AAA", "AAA", "BBB", "BBB"],
+        "espn_id": ["1", "2", "1", "2"],
+        "ats_result": ["cover", "no cover", "cover", "no cover"],
+        "cover_margin": [1.0, -1.0, 10.0, -1.0],
+        "team_margin": [1.0, -1.0, 10.0, -1.0],
+    })
+    summary = team_summary(long)
+    assert list(summary["team"]) == ["BBB", "AAA"]  # same cover %, BBB covers by more
