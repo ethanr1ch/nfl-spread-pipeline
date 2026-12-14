@@ -1,0 +1,6 @@
+pandas>=2.0
+requests>=2.31
+streamlit>=1.30
+seaborn>=0.13
+matplotlib>=3.8
+pytest>=7.4

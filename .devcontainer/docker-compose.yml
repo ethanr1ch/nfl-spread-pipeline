@@ -1,0 +1,9 @@
+services:
+  app:
+    image: mafudge/ist356:latest
+    volumes:
+      - ..:/workspace:cached
+    ports:
+      - "18888:8888"
+      - "18501:8501"
+    command: sleep infinity

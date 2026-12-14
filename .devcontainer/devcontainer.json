@@ -1,0 +1,21 @@
+{
+  "name": "NFL Spread Pipeline",
+  "dockerComposeFile": "docker-compose.yml",
+  "service": "app",
+  "workspaceFolder": "/workspace",
+  "forwardPorts": [18888, 18501, 18000],
+  "portsAttributes": {
+    "8888": { "label": "Jupyter" },
+    "8501": { "label": "Streamlit" }
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": ["ms-python.python", "ms-toolsai.jupyter"],
+      "settings": {
+        "python.testing.pytestEnabled": true,
+        "python.testing.pytestArgs": ["tests"],
+        "python.defaultInterpreterPath": "/usr/local/bin/python"
+      }
+    }
+  }
+}
